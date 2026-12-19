@@ -8,15 +8,64 @@
     <title>Aramax a Loja para seu Setup</title>
 </head>
 <body>
+<header class="topo">
+    <h1>Minha Loja Tech</h1>
+    <p>Produtos dinâmicos, carrinho salvo e frete via CEP</p>
+</header>
 
-    <section id="virine" aria-label="Catálogo de produtos"></section>
+<main class="container">
+    <section id="vitrine" class="vitrine" aria-label="Vitrine de produtos"></section>
 
-    <aside id="carrinho" class="carrinho">
-        <h2>carrinho</h2>
-
+    <aside id="carrinho" class="carrinho" aria-label="Carrinho de compras">
+    <h2>Carrinho</h2>
+    <ul id="lista-carrinho"></ul>
+    <p class="total">Total: <strong id="valor-total">R$ 0,00</strong></p>
+    <button id="btn-finalizar" type="button" disabled>Finalizar Compra</button>
+    <p id="mensagem-carrinho" class="feedback" aria-live="polite"></p>
     </aside>
+</main>
+
+<section id="checkout" class="checkout oculto" aria-label="Finalizar compra">
+    <h2>Checkout e Entrega</h2>
+    <p>Valor total do pedido: <strong id="checkout-total">R$ 0,00</strong></p>
+
+    <form id="form-checkout">
+    <div class="campo">
+        <label for="input-cep">CEP (8 dígitos)</label>
+        <div class="cep-grupo">
+        <input id="input-cep" type="text" maxlength="9" placeholder="01001000" />
+        <button id="btn-buscar-cep" type="button">Buscar CEP</button>
+        </div>
+        <p id="feedback-cep" class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="campo">
+        <label for="input-rua">Rua / Logradouro</label>
+        <input id="input-rua" type="text" required />
+    </div>
+
+    <div class="campo">
+        <label for="input-cidade-uf">Cidade / UF</label>
+        <input id="input-cidade-uf" type="text" required />
+    </div>
+
+    <div class="campo">
+        <label for="input-numero">Número</label>
+        <input id="input-numero" type="text" required />
+    </div>
+
+    <button type="submit">Confirmar Pedido</button>
+    </form>
+
+    <div id="confirmacao-pedido" class="confirmacao oculto"></div>
+</section>
+
+
 
 
     
 </body>
+<footer class="rodape">
+    <p>Projeto Final Integrador — Mini Marketplace Web</p>
+  </footer>
 </html>
