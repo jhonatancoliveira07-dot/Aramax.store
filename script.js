@@ -1,10 +1,10 @@
 const produtos = [
-{ id: 1, nome: "Fonte Real Corsair VS600 80Plus White Bivolt", preco: 249.90, imagem: "./produtos/Fonte Real Corsair VS600 80Plus White Bivolt.webp" },
-{ id: 2, nome: "Gabinete Gamer Lian Li Vector V100 Mid-Tower", preco: 129.90, imagem: "./produtos/Gabinete Gamer Lian Li Vector V100 Mid-Tower.webp" },
-{ id: 3, nome: "Kingston DDR4 Fury Beast Memória", preco: 199.00, imagem: "./produtos/Kingston DDR4 Fury Beast Memória.webp" },
-{ id: 4, nome: "Placa de Vídeo Pcyes AMD Radeon RX 550 4GB GDDR5", preco: 59.90, imagem: "./produtos/Placa de Vídeo Pcyes AMD Radeon RX 550 4GB GDDR5.webp" },
-{ id: 5, nome: "Placa Mãe MSI A520M-A PRO AM4", preco: 179.50, imagem: "./produtos/Placa Mãe MSI A520M-A PRO AM4.jpg" },
-{ id: 6, nome: "Processador AMD Ryzen 5 5600GT 3.6GHz (4.6GHz Turbo) Cache 19MB 6 Núcleos", preco: 149.00, imagem: "./produtos/Processador AMD Ryzen.jpg" }
+{ id: 1, nome: "Fonte Real Corsair VS600 80Plus White Bivolt", preco: 499.90, imagem: "./produtos/Fonte Real Corsair VS600 80Plus White Bivolt.webp" },
+{ id: 2, nome: "Gabinete Gamer Lian Li Vector V100 Mid-Tower", preco: 419.90, imagem: "./produtos/Gabinete Gamer Lian Li Vector V100 Mid-Tower.webp" },
+{ id: 3, nome: "Kingston DDR4 Fury Beast Memória 4Gb", preco: 99999.00, imagem: "./produtos/Kingston DDR4 Fury Beast Memória.webp" },
+{ id: 4, nome: "Placa de Vídeo Pcyes AMD Radeon RX 550 4GB GDDR5", preco: 679.90, imagem: "./produtos/Placa de Vídeo Pcyes AMD Radeon RX 550 4GB GDDR5.webp" },
+{ id: 5, nome: "Placa Mãe MSI A520M-A PRO AM4", preco: 357.50, imagem: "./produtos/Placa Mãe MSI A520M-A PRO AM4.jpg" },
+{ id: 6, nome: "Processador AMD Ryzen 5 5600GT 3.6GHz (4.6GHz Turbo) Cache 19MB 6 Núcleos", preco: 1369.00, imagem: "./produtos/Processador AMD Ryzen.jpg" }
 ];
 
 let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
